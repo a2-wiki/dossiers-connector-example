@@ -1,0 +1,17 @@
+{
+  "name": "dossiers-connector-example",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@dossier-wiki/cloud-sdk": "^0.1.0",
+    "@dossier-wiki/os-sdk": "^0.1.0",
+    "hono": "^4.12.21"
+  }
+}
